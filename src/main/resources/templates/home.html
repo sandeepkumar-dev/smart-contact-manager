@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  th:replace="~{base :: parent(~{::#content},~{::title},~{::script})}"
+>
+  <head>
+    <title>Home Page</title>
+  </head>
+  <body>
+    <div id="content">
+      <div
+        class="container mx-auto my-12 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg"
+      >
+        <div class="text-center mb-6">
+          <h1 class="text-4xl font-bold mb-2">
+            Welcome to Smart Contact Management
+          </h1>
+          <p class="text-lg text-gray-700 dark:text-gray-300">
+            Efficiently manage your contacts with ease and security.
+          </p>
+          <img
+            src="https://images.businessnewsdaily.com/app/uploads/2021/07/08121505/what-is-contact-management.png"
+            alt=""
+          />
+        </div>
+
+        <!-- Features -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="p-4 border border-gray-200 dark:border-gray-700 rounded-lg"
+          >
+            <i class="fas fa-user-circle text-3xl text-blue-500 mb-4"></i>
+            <h2 class="text-2xl font-semibold mb-2">Easy Contact Management</h2>
+            <p class="text-gray-600 dark:text-gray-400">
+              Add, edit, and delete contacts effortlessly with our user-friendly
+              interface.
+            </p>
+          </div>
+          <div
+            class="p-4 border border-gray-200 dark:border-gray-700 rounded-lg"
+          >
+            <i class="fas fa-shield-alt text-3xl text-green-500 mb-4"></i>
+            <h2 class="text-2xl font-semibold mb-2">Secure and Reliable</h2>
+            <p class="text-gray-600 dark:text-gray-400">
+              Your contacts are securely stored and managed with high-level
+              encryption.
+            </p>
+          </div>
+          <div
+            class="p-4 border border-gray-200 dark:border-gray-700 rounded-lg"
+          >
+            <i class="fas fa-cogs text-3xl text-yellow-500 mb-4"></i>
+            <h2 class="text-2xl font-semibold mb-2">Customizable Features</h2>
+            <p class="text-gray-600 dark:text-gray-400">
+              Customize the application to suit your specific needs and
+              preferences.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      console.log('home page');
+    </script>
+  </body>
+</html>
